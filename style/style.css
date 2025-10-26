@@ -1,0 +1,42 @@
+
+body{
+    background-color: rgb(194, 202, 210);
+}
+#card{
+    background-color: rgb(140, 139, 132);
+    padding: 10px;
+    display: block;
+    margin: 0% auto;
+    width: 400px;
+    border-radius: 8px;
+    border: 2px solid rgb(72, 55, 55);
+}
+#card-img{
+    width: 320px;
+    height: 320px;
+    border-radius: 8px;
+    display: block;
+}
+#card-prof{
+    margin: 0% auto;
+    text-align: center;
+    font-size: large;
+    font-family: sans-serif;
+}
+.card-icon{
+    display: block;
+    margin: 0% auto;
+    text-align: center;
+}
+.icon{
+    height: 20px;
+    width: 20px;
+    border-radius: 50px;
+    min-height:20px;
+    min-width:20px;
+    margin-top:5px;
+    padding:1%;
+}
+a{
+    text-decoration: none;
+}
